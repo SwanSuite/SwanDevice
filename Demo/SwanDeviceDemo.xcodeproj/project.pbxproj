@@ -1,0 +1,545 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E744028EE2469B681C4A7A5 /* ImagePickerPresentationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F4F81A845944F90C309AB89 /* ImagePickerPresentationTests.swift */; };
+		3ECA415333DB824C3117B064 /* PickerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33F6EEAF717EE37C094EC1AB /* PickerViewController.swift */; };
+		9CEAF22D3A31164ED40BEB07 /* SwanDevice in Frameworks */ = {isa = PBXBuildFile; productRef = C29B5C008F39F9BB71051310 /* SwanDevice */; };
+		C0F382DB37BE52B25151B185 /* ImagePickerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E51CB7E44A621D938B76966 /* ImagePickerUITests.swift */; };
+		D1520C6AE94245930A86BD54 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8020F0AE6591B1C616A300EB /* AppDelegate.swift */; };
+		E81ED9EABBC2710F0EE4AA1C /* SwanDevice in Frameworks */ = {isa = PBXBuildFile; productRef = DF0DC346F1D565B14CB614D8 /* SwanDevice */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		543A8F6EB1441DD6C68577E3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 96DE69361E58155B9D56F96B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 49EE43340BFD9C9095F69202;
+			remoteInfo = SwanDeviceDemo;
+		};
+		B6A6DFED38F25F6269CAC152 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 96DE69361E58155B9D56F96B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 49EE43340BFD9C9095F69202;
+			remoteInfo = SwanDeviceDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		33F6EEAF717EE37C094EC1AB /* PickerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PickerViewController.swift; sourceTree = "<group>"; };
+		69746BBD850C079EA08752A5 /* SwanDeviceDemoUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SwanDeviceDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F22970133CE15D1F77C42BB /* SwanDeviceDemoIntegrationTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SwanDeviceDemoIntegrationTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7695E8D12EA8A0631AD1C344 /* SwanDeviceDemo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SwanDeviceDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		798C45B29A1194AE08FBC62F /* SwanDevice */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SwanDevice; path = ..; sourceTree = SOURCE_ROOT; };
+		7E51CB7E44A621D938B76966 /* ImagePickerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePickerUITests.swift; sourceTree = "<group>"; };
+		7F4F81A845944F90C309AB89 /* ImagePickerPresentationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePickerPresentationTests.swift; sourceTree = "<group>"; };
+		8020F0AE6591B1C616A300EB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AAA6B219A810DDC0AE458EAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E81ED9EABBC2710F0EE4AA1C /* SwanDevice in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E99C566D30F05B21A16B47A5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9CEAF22D3A31164ED40BEB07 /* SwanDevice in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6EE6F7869AB8742A30473646 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				798C45B29A1194AE08FBC62F /* SwanDevice */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		90EA8C07DCF96E4ED7AE70A3 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8020F0AE6591B1C616A300EB /* AppDelegate.swift */,
+				33F6EEAF717EE37C094EC1AB /* PickerViewController.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B37028E4C092E1E900A852E0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7695E8D12EA8A0631AD1C344 /* SwanDeviceDemo.app */,
+				6F22970133CE15D1F77C42BB /* SwanDeviceDemoIntegrationTests.xctest */,
+				69746BBD850C079EA08752A5 /* SwanDeviceDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C8C3A933CA9F9FC97F41AF7D /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				7E51CB7E44A621D938B76966 /* ImagePickerUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		DF517CD281369D1C90B4FD36 /* IntegrationTests */ = {
+			isa = PBXGroup;
+			children = (
+				7F4F81A845944F90C309AB89 /* ImagePickerPresentationTests.swift */,
+			);
+			path = IntegrationTests;
+			sourceTree = "<group>";
+		};
+		F51262CCE9256CDBDAB1DF86 = {
+			isa = PBXGroup;
+			children = (
+				90EA8C07DCF96E4ED7AE70A3 /* App */,
+				DF517CD281369D1C90B4FD36 /* IntegrationTests */,
+				6EE6F7869AB8742A30473646 /* Packages */,
+				C8C3A933CA9F9FC97F41AF7D /* UITests */,
+				B37028E4C092E1E900A852E0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		12FFF4A59AF7A1EDD43878FF /* SwanDeviceDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D6F003B9290FEECC092A6686 /* Build configuration list for PBXNativeTarget "SwanDeviceDemoUITests" */;
+			buildPhases = (
+				C7C41351751E8D79F1F32D5D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				748B35B9A361B78F7E267D1F /* PBXTargetDependency */,
+			);
+			name = SwanDeviceDemoUITests;
+			packageProductDependencies = (
+			);
+			productName = SwanDeviceDemoUITests;
+			productReference = 69746BBD850C079EA08752A5 /* SwanDeviceDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		49EE43340BFD9C9095F69202 /* SwanDeviceDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5106E8FFA8160B1A85E1D81C /* Build configuration list for PBXNativeTarget "SwanDeviceDemo" */;
+			buildPhases = (
+				EEE14B91236736719BF767A3 /* Sources */,
+				AAA6B219A810DDC0AE458EAD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SwanDeviceDemo;
+			packageProductDependencies = (
+				DF0DC346F1D565B14CB614D8 /* SwanDevice */,
+			);
+			productName = SwanDeviceDemo;
+			productReference = 7695E8D12EA8A0631AD1C344 /* SwanDeviceDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		820E70EDC9D30C523964A746 /* SwanDeviceDemoIntegrationTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5613EB778DD534DB0EE51B1A /* Build configuration list for PBXNativeTarget "SwanDeviceDemoIntegrationTests" */;
+			buildPhases = (
+				472A3533ED89200A65ED85A7 /* Sources */,
+				E99C566D30F05B21A16B47A5 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3EF3918F336C4327A7ADEFF5 /* PBXTargetDependency */,
+			);
+			name = SwanDeviceDemoIntegrationTests;
+			packageProductDependencies = (
+				C29B5C008F39F9BB71051310 /* SwanDevice */,
+			);
+			productName = SwanDeviceDemoIntegrationTests;
+			productReference = 6F22970133CE15D1F77C42BB /* SwanDeviceDemoIntegrationTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		96DE69361E58155B9D56F96B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					12FFF4A59AF7A1EDD43878FF = {
+						TestTargetID = 49EE43340BFD9C9095F69202;
+					};
+				};
+			};
+			buildConfigurationList = 27C9901115630807514B7659 /* Build configuration list for PBXProject "SwanDeviceDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F51262CCE9256CDBDAB1DF86;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				64F333E09C10166C4B28E3A4 /* XCLocalSwiftPackageReference ".." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B37028E4C092E1E900A852E0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				49EE43340BFD9C9095F69202 /* SwanDeviceDemo */,
+				12FFF4A59AF7A1EDD43878FF /* SwanDeviceDemoUITests */,
+				820E70EDC9D30C523964A746 /* SwanDeviceDemoIntegrationTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		472A3533ED89200A65ED85A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E744028EE2469B681C4A7A5 /* ImagePickerPresentationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7C41351751E8D79F1F32D5D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0F382DB37BE52B25151B185 /* ImagePickerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEE14B91236736719BF767A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1520C6AE94245930A86BD54 /* AppDelegate.swift in Sources */,
+				3ECA415333DB824C3117B064 /* PickerViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3EF3918F336C4327A7ADEFF5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 49EE43340BFD9C9095F69202 /* SwanDeviceDemo */;
+			targetProxy = 543A8F6EB1441DD6C68577E3 /* PBXContainerItemProxy */;
+		};
+		748B35B9A361B78F7E267D1F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 49EE43340BFD9C9095F69202 /* SwanDeviceDemo */;
+			targetProxy = B6A6DFED38F25F6269CAC152 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0E95E6428985FC3C60CFA58A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a photo in the SwanDevice demo.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwanDeviceDemo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		24D17B6CE531C9401E6AB710 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		4CFC1A7E9599487F4AAC9824 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwanDeviceDemo.IntegrationTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SwanDeviceDemo.app/SwanDeviceDemo";
+			};
+			name = Release;
+		};
+		7D2A1E3784637DB18501EB73 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwanDeviceDemo.UITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SwanDeviceDemo;
+			};
+			name = Release;
+		};
+		D3A25C5F471A4652AD931C21 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwanDeviceDemo.IntegrationTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SwanDeviceDemo.app/SwanDeviceDemo";
+			};
+			name = Debug;
+		};
+		D697F0A517BD3F4BFBF4DC57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		DD55DF37DFFDECD9AD181327 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a photo in the SwanDevice demo.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwanDeviceDemo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F8F7A4C84855257F8AE32DFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwanDeviceDemo.UITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SwanDeviceDemo;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		27C9901115630807514B7659 /* Build configuration list for PBXProject "SwanDeviceDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24D17B6CE531C9401E6AB710 /* Debug */,
+				D697F0A517BD3F4BFBF4DC57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5106E8FFA8160B1A85E1D81C /* Build configuration list for PBXNativeTarget "SwanDeviceDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0E95E6428985FC3C60CFA58A /* Debug */,
+				DD55DF37DFFDECD9AD181327 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5613EB778DD534DB0EE51B1A /* Build configuration list for PBXNativeTarget "SwanDeviceDemoIntegrationTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3A25C5F471A4652AD931C21 /* Debug */,
+				4CFC1A7E9599487F4AAC9824 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D6F003B9290FEECC092A6686 /* Build configuration list for PBXNativeTarget "SwanDeviceDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8F7A4C84855257F8AE32DFA /* Debug */,
+				7D2A1E3784637DB18501EB73 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		64F333E09C10166C4B28E3A4 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C29B5C008F39F9BB71051310 /* SwanDevice */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwanDevice;
+		};
+		DF0DC346F1D565B14CB614D8 /* SwanDevice */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwanDevice;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 96DE69361E58155B9D56F96B /* Project object */;
+}

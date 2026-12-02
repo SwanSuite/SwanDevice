@@ -72,6 +72,12 @@ A selection limit of `0` allows multiple selections without a count limit. The s
 
 <sub>For programmatic dismissal, cancel the task awaiting the picker. Calling <code>dismiss()</code> directly can leave the task suspended.</sub>
 
+## ImagePicker demo
+
+Open [SwanDeviceDemo.xcodeproj](Demo/SwanDeviceDemo.xcodeproj) in Xcode and select the `SwanDeviceDemo` scheme and an iPhone simulator. Before running **Product → Test**, launch the simulator and run `bash Demo/seed-simulator-photos.sh` from the package root to add two sample images. If several simulators are booted, pass the target simulator's UUID as the first argument.
+
+The tests cover single and multiple selection, image previews, camera availability, dismissal by button or swipe, cancellation of an active task, and overlapping requests. Run on a device to try camera capture.
+
 ## Speech recognition on iOS and macOS
 
 Keep the same `SpeechRecognizer` instance between the start and stop actions. Call both methods on the main actor. `startRecording()` requests microphone and speech permissions. `stopRecording()` returns the final transcription or throws an error. Observe `state` to update the recording UI.

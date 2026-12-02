@@ -114,9 +114,6 @@ public final class ImagePicker {
                 delegate.continuation = continuation
                 picker.presentationController?.delegate = delegate
                 viewController.present(picker, animated: true)
-                if picker.presentingViewController == nil {
-                    delegate.deliver(result: .cancelled)
-                }
             }
         } onCancel: {
             Task { @MainActor in
