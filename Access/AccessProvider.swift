@@ -102,7 +102,6 @@ public enum Access {
         // MARK: - Audio Microphone Subsystem
 
         /// An automated, atomic privacy manager mediating hardware access permissions for the device microphone.
-        @available(tvOS 17.0, *)
         public enum Audio: AccessProvider {
             public typealias AuthorizationStatus = Bool
 
@@ -123,7 +122,6 @@ public enum Access {
         // MARK: - Video Camera Subsystem
 
         /// An automated, atomic privacy manager mediating hardware access permissions for the device capture camera lenses.
-        @available(tvOS 17.0, *)
         public enum Video: AccessProvider {
             public typealias AuthorizationStatus = Bool
 

@@ -14,10 +14,10 @@ SwanDevice — пакет Swift для запроса разрешений, съ
 
 Swift 6.0 или новее. Для целевого модуля на iOS используется зависимость SwanCore.
 
-| API | iOS 17+ | macOS 14+ | tvOS 16+ |
+| API | iOS 17+ | macOS 14+ | tvOS 17+ |
 | --- | --- | --- | --- |
 | `Access.PhotoLibrary` | Да | Да | Да |
-| `Access.Capture.Audio`, `Access.Capture.Video` | Да | Да | tvOS 17+ |
+| `Access.Capture.Audio`, `Access.Capture.Video` | Да | Да | Да |
 | `Access.SpeechRecognizer`, `SpeechRecognizer` | Да | Да | — |
 | `ImagePicker` | Да | — | — |
 

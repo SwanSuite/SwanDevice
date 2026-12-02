@@ -14,10 +14,10 @@ SwanDevice is a Swift package for requesting media permissions, capturing or sel
 
 Swift 6.0 or later. SwanCore is a dependency of the iOS target.
 
-| API | iOS 17+ | macOS 14+ | tvOS 16+ |
+| API | iOS 17+ | macOS 14+ | tvOS 17+ |
 | --- | --- | --- | --- |
 | `Access.PhotoLibrary` | Yes | Yes | Yes |
-| `Access.Capture.Audio`, `Access.Capture.Video` | Yes | Yes | tvOS 17+ |
+| `Access.Capture.Audio`, `Access.Capture.Video` | Yes | Yes | Yes |
 | `Access.SpeechRecognizer`, `SpeechRecognizer` | Yes | Yes | — |
 | `ImagePicker` | Yes | — | — |
 
