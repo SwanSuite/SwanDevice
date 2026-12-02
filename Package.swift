@@ -13,9 +13,8 @@ let package = Package(
             dependencies: [
                 .product(name: "SwanCore", package: "SwanCore", condition: .when(platforms: [.iOS]))
             ],
-            path: ".",
-            exclude: ["LICENSE", "README.md", "README.ru.md"],
-            sources: ["Access", "AudioRecorder.swift", "ImagePicker", "SpeechRecognizer"]
-        )
+            path: "Sources"
+        ),
+        .testTarget(name: "SwanDeviceTests", dependencies: ["SwanDevice"], path: "Tests")
     ]
 )
