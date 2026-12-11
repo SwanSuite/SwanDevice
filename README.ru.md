@@ -1,15 +1,14 @@
 # SwanDevice
 
-[![Swift 6](https://img.shields.io/badge/Swift-6-52B1F4.svg)](https://www.swift.org/)
+SwanDevice — пакет Swift для запроса разрешений, съёмки и выбора изображений, а также распознавания речи с микрофона.
+
+[![Swift 6](https://img.shields.io/badge/Swift-6-F49124.svg)](https://www.swift.org/)
 [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-52B1F4.svg)](https://www.swift.org/documentation/package-manager/)
-![Platforms](https://img.shields.io/badge/platforms-macOS_%7C_iOS_%7C_tvOS-lightgrey.svg)
-[![MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/SwanDevice?color=lightgrey)
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/SwanSuite/SwanDevice?color=52B1F4)
+[![Platforms](https://img.shields.io/badge/platforms-macOS_%7C_iOS_%7C_tvOS-52B1F4.svg)](#требования)
+![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/SwanDevice?color=lightgray)
+[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/SwanDevice?color=52B1F4)](https://github.com/SwanSuite/SwanDevice/releases)
 
 [![English](https://img.shields.io/badge/Language-English-EBAC73.svg)](README.md)
-
-SwanDevice — пакет Swift для запроса разрешений, съёмки и выбора изображений, а также распознавания речи с микрофона.
 
 ## Требования
 
